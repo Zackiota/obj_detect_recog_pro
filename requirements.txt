@@ -1,0 +1,11 @@
+streamlit>=1.30.0
+ultralytics>=8.2.0
+torch>=2.0.0
+torchvision>=0.15.0
+easyocr
+opencv-python-headless
+Pillow
+numpy
+timm
+matplotlib
+
